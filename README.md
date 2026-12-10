@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6ec7,50:7873f5,100:4facfe&height=220&section=header&text=Hi,%20I'm%20Ayush&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Learner%20%7C%20Python%20Developer&descAlignY=55" width="100%" alt="Hi, I’m Ayush" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff6ec7,50:7873f5,100:4facfe&height=220&section=header&text=Hi,%20I'm%20Mamoon&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Learner%20%7C%20Python%20Developer&descAlignY=55" width="100%" alt="Hi, I’m Mamoon" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=BCA+1st+Year+(AEDP)+%F0%9F%8E%93;Jain+University%2C+Bangalore+%F0%9F%8F%AB;I+build+things+with+Python+%F0%9F%90%8D;Learning+Full+Stack+Development+%F0%9F%9A%80" alt="Typing introduction" />
 
