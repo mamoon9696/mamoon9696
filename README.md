@@ -36,12 +36,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ayushmadara&show_icons=true&theme=radical&hide_border=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushmadara&layout=compact&theme=radical&hide_border=true" height="165" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mamoon9696&theme=radical" height="165" alt="GitHub stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mamoon9696&theme=radical" height="165" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=ayushmadara&theme=radical&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=mamoon9696&theme=radical&hide_border=true" alt="GitHub streak" />
 
 </div>
 
@@ -49,9 +49,9 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/Follow_ayushmadara-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushmadara)
+[![GitHub](https://img.shields.io/badge/Follow_Me-A855F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mamoon9696)
 
-![Profile views](https://komarev.com/ghpvc/?username=ayushmadara&color=ff6ec7&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile views](https://komarev.com/ghpvc/?username=mamoon9696&color=ff6ec7&style=for-the-badge&label=PROFILE+VIEWS)
 
 ⭐ *Thanks for visiting!*
 
